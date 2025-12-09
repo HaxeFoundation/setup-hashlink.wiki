@@ -8,14 +8,13 @@ jobs:
     strategy:
       matrix:
         platform: [macos-latest, ubuntu-latest, windows-latest]
-        version: [<=1.10, latest]
+        version: [<=1.10, latest, nightly]
     steps:
       - uses: actions/checkout@v5
-      - uses: lix-pm/setup-lix@master
-      - uses: cedx/setup-hashlink@v8
+      - uses: krdlab/setup-haxe@v2
+      - uses: haxefoundation/setup-hashlink@v1
         with:
           version: ${{matrix.version}}
       - run: hl --version
-      - run: lix download
       - run: haxe test.hxml
 ```
