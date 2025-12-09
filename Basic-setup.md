@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: krdlab/setup-haxe@v2
-      - uses: haxefoundation/setup-hashlink@v1
+      - uses: HaxeFoundation/setup-hashlink@v1
         with:
           version: =1.15.0
       - run: hl --version

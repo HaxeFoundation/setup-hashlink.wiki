@@ -10,7 +10,7 @@ Set up the HashLink VM in a workflow:
 
 ```yaml
 steps:
-  - uses: haxefoundation/setup-hashlink@v1
+  - uses: HaxeFoundation/setup-hashlink@v1
   - run: hl --version
 ```
 
